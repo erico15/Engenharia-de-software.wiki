@@ -2,6 +2,12 @@
 
   
   
-professor JOSÉ ALVES
+professor JOSÉ ALVES   
+  
+  
 
-[REDMINE](https://github.com/erico15/RESUMO/wiki/redmine)
+[REDMINE](https://github.com/erico15/RESUMO/wiki/redmine)  
+
+  
+
+[GITHUB](https://github.com/erico15/RESUMO/wiki/GITHUB)
